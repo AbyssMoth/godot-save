@@ -5,7 +5,7 @@
 
 - Автор: RimuruDev. Студия: Abyss Moth. Лицензия: MIT.
 - Движок: Godot 4.x (проверено на 4.7).
-- Standalone: работает с обычным `Dictionary`, не требует других аддонов. Хорошо стыкуется с `godot-reactive`.
+- Standalone: работает с обычным `Dictionary`, не требует других аддонов. Хорошо стыкуется с [`godot-reactive`](https://github.com/AbyssMoth/godot-reactive).
 - Обфускация-safe: данные сериализуешь сам типизированным вызовом, в API нет вызовов методов по строке.
 
 ---
